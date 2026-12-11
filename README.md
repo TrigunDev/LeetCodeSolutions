@@ -317,6 +317,7 @@ This repository contains my solutions to various LeetCode problems, written in *
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Trigun-123/LeetCodeSolutions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/Trigun-123/LeetCodeSolutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Trigun-123/LeetCodeSolutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/Trigun-123/LeetCodeSolutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -708,6 +709,7 @@ This repository contains my solutions to various LeetCode problems, written in *
 | [3643-flip-square-submatrix-vertically](https://github.com/Trigun-123/LeetCodeSolutions/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Trigun-123/LeetCodeSolutions/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Trigun-123/LeetCodeSolutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/Trigun-123/LeetCodeSolutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
